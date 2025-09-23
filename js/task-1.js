@@ -19,9 +19,9 @@ console.log("⛛");
 // #endregion
 
 function makeTransaction(quantity, pricePerDroid, customerCredits) {
-  let priceSum = quantity * pricePerDroid;
-  if (priceSum <= customerCredits) {
-    return `You ordered ${quantity} droids worth ${pricePerDroid}!`;
+  let totalPrice = quantity * pricePerDroid;
+  if (totalPrice <= customerCredits) {
+    return `You ordered ${quantity} droids worth ${totalPrice}!`;
   } else {
     return "Insufficient funds!";
   }
